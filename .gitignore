@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Relatórios gerados pelos scripts de auditoria (G4-N3-02)
+RELATORIO_LOGS.md
+RELATORIO_DEAD_CODE.md
